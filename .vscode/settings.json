@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "online-bookstore.db",
+            "database": "online-bookstore.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
